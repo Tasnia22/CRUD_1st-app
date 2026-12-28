@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 import 'package:flutter/material.dart';
 import 'package:sqflite/sqflite.dart';
 import 'package:path/path.dart';
@@ -220,25 +220,7 @@ class _CrudlayoutState extends State<Crudlayout> {
           ],
         ),
       ),
-=======
-import 'package:contact_managementapp/homepage.dart';
-import 'package:flutter/material.dart';
-void main(){
-  runApp(const ContactView());
-}
 
-class ContactView extends StatelessWidget {
-  const ContactView({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(debugShowCheckedModeBanner: false,
-      title: "Contact Management App",
-        theme: ThemeData(
-          colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurpleAccent),
-        ),
-        home: const Homepage(),
->>>>>>> 60ea09ad9d160f75cec72b129171d05eb10be1be
     );
   }
 }
